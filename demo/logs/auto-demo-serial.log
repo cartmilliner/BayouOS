@@ -1,0 +1,173 @@
+
+ISOLINUX 6.04 6.04-pre3-3-g05ac953c*  Copyright (C) 1994-2015 H. Peter Anvin et al
+e%@)0(B[0;37;40m[?25l[2J[11;5H[0;30;44mlqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqk[12;5H[0;30;44mx[0;1;36;44m                              BayouOS                               [0;30;44mx[13;5H[0;30;44mtqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqu[14;5H[0;30;44mx[0;7;37;40m BayouOS live (x86_64, BIOS)                                        [0;30;44mx[15;5H[0;30;44mx[0;37;44m BayouOS live (x86_64, BIOS) with [0;1;37;44ms[0;37;44mpeech                            [0;30;44mx[16;5H[0;30;44mx[0;37;44m Boot existing OS                                                   [0;30;44mx[17;5H[0;30;44mx[0;37;44m Run Memtest86+ (RAM test)                                          [0;30;44mx[18;5H[0;30;44mx[0;37;44m Hardware Information (HDT)                                         [0;30;44mx[19;5H[0;30;44mx[0;37;44m Reboot                                                             [0;30;44mx[20;5H[0;30;44mx[0;37;44m Power Off                                                          [0;30;44mx[21;5H[0;30;44mmqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqj[0;31;40m[24;26HPress [Tab] to edit options[0;37;40m[28;1H[0;37;40m[26;1HBoot the BayouOS live on BIOS.[K[27;1HIt allows you to install BayouOS or perform system maintenance.[K[28;1H[K[K[29;1H[K[30;1H[30;24H[0;37;40mAutomatic boot in [0;1;37;40m15[0;37;40m seconds...[30;24H[0;37;40mAutomatic boot in [0;1;37;40m14[0;37;40m seconds...[30;24H[0;37;40mAutomatic boot in [0;1;37;40m13[0;37;40m seconds...[30;24H[0;37;40mAutomatic boot in [0;1;37;40m12[0;37;40m seconds...[30;24H[0;37;40mAutomatic boot in [0;1;37;40m11[0;37;40m seconds...[30;24H[0;37;40mAutomatic boot in [0;1;37;40m10[0;37;40m seconds...[30;24H[0;37;40m Automatic boot in [0;1;37;40m9[0;37;40m seconds... [30;25H[0;37;40mAutomatic boot in [0;1;37;40m8[0;37;40m seconds...[30;25H[0;37;40mAutomatic boot in [0;1;37;40m7[0;37;40m seconds...[30;25H[0;37;40mAutomatic boot in [0;1;37;40m6[0;37;40m seconds...[30;25H[0;37;40mAutomatic boot in [0;1;37;40m5[0;37;40m seconds...[30;25H[0;37;40mAutomatic boot in [0;1;37;40m4[0;37;40m seconds...[30;25H[0;37;40mAutomatic boot in [0;1;37;40m3[0;37;40m seconds...[30;25H[0;37;40mAutomatic boot in [0;1;37;40m2[0;37;40m seconds...[30;24H[0;37;40m Automatic boot in [0;1;37;40m1[0;37;40m second... [11;5H[0;30;44mlqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqk[12;5H[0;30;44mx[0;1;36;44m                              BayouOS                               [0;30;44mx[13;5H[0;30;44mtqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqu[14;5H[0;30;44mx[0;7;37;40m BayouOS live (x86_64, BIOS)                                        [0;30;44mx[15;5H[0;30;44mx[0;37;44m BayouOS live (x86_64, BIOS) with [0;1;37;44ms[0;37;44mpeech                            [0;30;44mx[16;5H[0;30;44mx[0;37;44m Boot existing OS                                                   [0;30;44mx[17;5H[0;30;44mx[0;37;44m Run Memtest86+ (RAM test)                                          [0;30;44mx[18;5H[0;30;44mx[0;37;44m Hardware Information (HDT)                                         [0;30;44mx[19;5H[0;30;44mx[0;37;44m Reboot                                                             [0;30;44mx[20;5H[0;30;44mx[0;37;44m Power Off                                                          [0;30;44mx[21;5H[0;30;44mmqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqj[0;31;40m[24;26HPress [Tab] to edit options[0;37;40m[28;1H[?25he%@)0(B[0;37;40m[?25l[2J[?25h[28;1H[0mLoading /arch/boot/x86_64/vmlinuz-linux... ok
+Loading /arch/boot/x86_64/initramfs-linux.img...ok
+[    0.127099] virt/tdx: TDX not supported by the host platform
+[!p]104\[0m[?7h[1G[0J7[32766;32766H[6n8[!p]104\[0m[?7h[1G[0J7[32766;32766H[6n8]3008;start=cda471f091fe4399bff1b7a1356559e8;user=root;hostname=bayouos;machineid=b43e95886067457d8eff5e96cad50b0d;bootid=2f2167cd9d8f4ed6a02fa05542e4dde6;pid=721;pidfdid=4486;comm=(agetty);servicename=serial-getty@ttyS0.service;invocationid=0413cee72f3f4d24b269eba8b14a66e8;type=service\P+q6E616D65\
+[1;35mBayouOS[0m [1;33mLive[0m (7.3.6-arch1-2) - bayouos on ttyS0
+[0;32mFirewall on, zram swap on. Log in as root (no password on live media).[0m
+
+bayouos login: root (automatic login)
+
+
+[1;35m  ____                          [1;33m ___  ____  [0m
+[1;35m | __ )  __ _ _   _  ___  _   _ [1;33m/ _ \/ ___| [0m
+[1;35m |  _ \ / _` | | | |/ _ \| | | |[1;33m | | \___ \ [0m
+[1;35m | |_) | (_| | |_| | (_) | |_| |[1;33m |_| |___) |[0m
+[1;35m |____/ \__,_|\__, |\___/ \__,_|[1;33m\___/|____/ [0m
+[1;35m              |___/             [0m
+[1;32m  Live developer & sysadmin toolkit - built on Arch Linux[0m
+
+  [1;33mbayou-info[0m   verify BayouOS features (zram, firewall, tuning, tools)
+  [1;33mbtop[0m         resource monitor      [1;33mnvim[0m   editor
+  [1;33mrg / fd / bat / eza[0m  modern CLI tools [1;33mtmux[0m   multiplexer
+  Boot report: [1;33m/var/log/bayouos/boot-report.log[0m
+
+]3008;start=d57ee009d4834451a01f03530ad2acbf;user=root;hostname=bayouos;machineid=b43e95886067457d8eff5e96cad50b0d;bootid=2f2167cd9d8f4ed6a02fa05542e4dde6;pid=721;pidfdid=4486;comm=login;targetuser=root;sessionid=3;type=session\[m[1m[35m[35m        .:.        [33m[m  [m[1m[33mroot[m@[1m[33mbayouos[m
+[1m[33m[35m      .:::::.      [33m[m  ------------
+[1m[33m[35m     ::[32m /\ [35m:::     [33m[m  [m[1m[35mOS     [m[m  [mBayouOS Live (Arch-based) x86_64
+[1m[33m[35m    :::[32m/  \[35m::::    [33m[m  [m[1m[35mKernel [m[m  [mLinux 7.3.6-arch1-2
+[1m[33m[35m   ::::[32m|  |[35m:::::   [33m[m  [m[1m[35mUptime [m[m  [m23 seconds
+[1m[33m[35m  :::::[32m|  |[35m::::::  [33m[m  [m[1m[35mPkgs   [m[m  [m488 (pacman)
+[1m[33m[33m ~~~~~~[32m|  |[33m~~~~~~~ [33m[m  [m[1m[35mShell  [m[m  [mzsh 5.9.2
+[1m[33m[33m  ~~~ ~[32m/__\[33m~ ~~~   [33m[m  [m[1m[35mCPU    [m[m  [mAMD EPYC 9V74 80-Core (2) @ 2.60 GHz
+[1m[33m[35m B A Y O U   O S   [33m[m  [m[1m[35mMemory [m[m  [m336.74 MiB / 1.91 GiB ([32m17%[m)
+                     [m[1m[35mzram   [m[m  [m0 B / 979.00 MiB ([32m0%[m)
+                     [m[1m[35mIP     [m[m  [m10.0.2.15/24
+                     
+                     [m[40m   [41m   [42m   [43m   [44m   [45m   [46m   [47m   [m
+                     [5m[100m   [101m   [102m   [103m   [104m   [105m   [106m   [107m   [m
+[m[1m[7m#[27m[1m[0m(B                                                                                [0m(B[27m[24m[J[35m[1m[35mroot@bayouos[0m(B[35m[39m [33m~[39m [32m❯[39m [K[?2004heecho __BAYOU_$((1+1))_READY__[?2004l
+__BAYOU_2_READY__
+[1m[7m#[27m[1m[0m(B                                                                                clear
+[0m(B[27m[24m[J[35m[1m[35mroot@bayouos[0m(B[35m[39m [33m~[39m [32m❯[39m [K[?2004hcclear[?2004l
+[H[J[1m[7m#[27m[1m[0m(B                                                                                [0m(B[27m[24m[J[35m[1m[35mroot@bayouos[0m(B[35m[39m [33m~[39m [32m❯[39m [K[?2004hccat /etc/os-release[?2004l
+NAME[35m=[0m[32m"[0m[32mBayouOS[0m[32m"[0m
+PRETTY_NAME[35m=[0m[32m"[0m[32mBayouOS Live (Arch-based)[0m[32m"[0m
+ID[35m=[0m[32mbayouos[0m
+ID_LIKE[35m=[0m[32march[0m
+BUILD_ID[35m=[0m[32mrolling[0m
+VERSION_ID[35m=[0m[32mrolling[0m
+ANSI_COLOR[35m=[0m[32m"[0m[32m38;2;155;89;182[0m[32m"[0m
+HOME_URL[35m=[0m[32m"[0m[32mhttps://github.com/[0m[32m"[0m
+DOCUMENTATION_URL[35m=[0m[32m"[0m[32mhttps://github.com/[0m[32m"[0m
+SUPPORT_URL[35m=[0m[32m"[0m[32mhttps://github.com/[0m[32m"[0m
+BUG_REPORT_URL[35m=[0m[32m"[0m[32mhttps://github.com/[0m[32m"[0m
+LOGO[35m=[0m[32marchlinux-logo[0m
+IMAGE_ID[35m=[0m[32mbayouos[0m
+IMAGE_VERSION[35m=[0m[32m2026.12.01[0m
+[1m[7m#[27m[1m[0m(B                                                                                [0m(B[27m[24m[J[35m[1m[35mroot@bayouos[0m(B[35m[39m [33m~[39m [32m❯[39m [K[?2004huuname -a[?2004l
+Linux bayouos 7.3.6-arch1-2 #1 SMP PREEMPT_DYNAMIC Sat, 28 Nov 2026 21:15:57 +0000 x86_64 GNU/Linux
+[1m[7m#[27m[1m[0m(B                                                                                [0m(B[27m[24m[J[35m[1m[35mroot@bayouos[0m(B[35m[39m [33m~[39m [32m❯[39m [K[?2004hffastfetch --pipe[?2004l
+        .:.          root@bayouos
+      .:::::.        ------------
+     :: /\ :::       OS       BayouOS Live (Arch-based) x86_64
+    :::/  \::::      Kernel   Linux 7.3.6-arch1-2
+   ::::|  |:::::     Uptime   49 seconds
+  :::::|  |::::::    Pkgs     488 (pacman)
+ ~~~~~~|  |~~~~~~~   Shell    zsh 5.9.2
+  ~~~ ~/__\~ ~~~     CPU      AMD EPYC 9V74 80-Core (2) @ 2.60 GHz
+ B A Y O U   O S     Memory   335.21 MiB / 1.91 GiB (17%)
+                     zram     0 B / 979.00 MiB (0%)
+                     IP       10.0.2.15/24
+                     
+                     [40m   [41m   [42m   [43m   [44m   [45m   [46m   [47m   [m
+                     [5m[100m   [101m   [102m   [103m   [104m   [105m   [106m   [107m   [m
+[1m[7m#[27m[1m[0m(B                                                                                [0m(B[27m[24m[J[35m[1m[35mroot@bayouos[0m(B[35m[39m [33m~[39m [32m❯[39m [K[?2004hbbayou-info; echo __RC=$?__[?2004l
+[1;35mBayouOS[0m [1;33msystem verification[0m  (2026-12-01 04:24:06)
+
+[1;35m▌ 1. Identity & appearance[0m
+     OS: BayouOS Live (Arch-based)   host: bayouos   kernel: 7.3.6-arch1-2
+  [1;32m✔[0m os-release branded (ID=bayouos)
+  [1;32m✔[0m hostname is bayouos
+  [1;32m✔[0m custom MOTD installed
+  [1;32m✔[0m custom console font (terminus) configured
+  [1;32m✔[0m fastfetch BayouOS logo present
+
+[1;35m▌ 2. Added software packages[0m
+  [1;32m✔[0m fastfetch 2.72.0-1
+  [1;32m✔[0m btop 1.4.8-1
+  [1;32m✔[0m htop 3.5.3-1
+  [1;32m✔[0m ncdu 2.9.2-1
+  [1;32m✔[0m git 2.56.1-1
+  [1;32m✔[0m neovim 0.12.6-1
+  [1;32m✔[0m tmux 3.8-1
+  [1;32m✔[0m python 3.14.10-1
+  [1;32m✔[0m jq 1.8.2-1
+  [1;32m✔[0m ripgrep 16.0.0-1
+  [1;32m✔[0m fd 10.5.2-1
+  [1;32m✔[0m bat 0.27.0-1
+  [1;32m✔[0m eza 0.23.5-2
+  [1;32m✔[0m tree 2.3.2-1
+
+[1;35m▌ 3. System-level modifications[0m
+  [1;32m✔[0m zram compressed swap: /dev/zram0 979 MiB ([zstd])
+  [1;32m✔[0m vm.swappiness = 180 (zram-tuned)
+  [1;32m✔[0m TCP congestion control = bbr
+  [1;32m✔[0m default qdisc = fq
+  [1;32m✔[0m kernel.kptr_restrict = 2 (hardening)
+  [1;32m✔[0m kernel.dmesg_restrict = 1 (hardening)
+  [1;32m✔[0m nftables.service enabled at boot
+  [1;32m✔[0m nftables.service ran without failure
+  [1;32m✔[0m firewall table inet bayouos_filter loaded
+  [1;32m✔[0m inbound policy = drop
+  [1;32m✔[0m boot report service ran
+  [1;32m✔[0m boot report log written
+
+[1;32mAll 31 checks passed — BayouOS is fully operational.[0m
+__RC=0__
+[1m[7m#[27m[1m[0m(B                                                                                [0m(B[27m[24m[J[35m[1m[35mroot@bayouos[0m(B[35m[39m [33m~[39m [32m❯[39m [K[?2004hccat /var/log/bayouos/boot-report.log[?2004l
+==================== BayouOS boot report ====================
+date:      [33m2026-12-01[0m[35mT[0m[33m04:23:24[0m+[33m00[0m:[33m00[0m
+os:        BayouOS Live (Arch-based)
+kernel:    [33m7[0m[33m.[0m[33m3[0m.[33m6[0m-arch1-[33m2[0m
+hostname:  bayouos
+cmdline:   [36mBOOT_IMAGE[0m[35m=[0m/arch/boot/x86_64/vmlinuz-linux [36marchisobasedir[0m[35m=[0march [36marchisosearchuuid[0m[35m=[0m[33m2026-12-01[0m-[33m04[0m-[33m12[0m-[33m34[0m-[33m00[0m  [36mconsole[0m[35m=[0mttyS0,[33m115200[0m [36mconsole[0m[35m=[0mtty0 [36minitrd[0m[35m=[0m/arch/boot/x86_64/initramfs-linux.img
+boot time: 
+-------------------------------------------------------------
+[ OK ] zram swap active (zram-generator)
+[ OK ] swappiness tuned to [33m180[0m
+[ OK ] TCP BBR congestion control
+[ OK ] kernel pointer hiding ([36mkptr[0m[35m=[0m[33m2[0m)
+[ OK ] nftables firewall loaded
+[ OK ] os-release branded as BayouOS
+-------------------------------------------------------------
+swap devices:
+NAME       TYPE      SIZE USED PRIO
+/dev/zram0 partition 979M   0B  [33m100[0m
+=============================================================
+[1m[7m#[27m[1m[0m(B                                                                                [0m(B[27m[24m[J[35m[1m[35mroot@bayouos[0m(B[35m[39m [33m~[39m [32m❯[39m [K[?2004hzzramctl; swapon --show[?2004l
+NAME       ALGORITHM DISKSIZE  DATA COMPR TOTAL STREAMS MOUNTPOINT
+/dev/zram0 zstd          979M    4K   64B   20K         [SWAP]
+]8;;device file or partition path\NAME]8;;\       ]8;;type of the device\TYPE]8;;\      ]8;;size of the swap area\SIZE]8;;\ ]8;;bytes in use\USED]8;;\ ]8;;swap priority\PRIO]8;;\
+/dev/zram0 partition 979M   0B  100
+[1m[7m#[27m[1m[0m(B                                                                                [0m(B[27m[24m[J[35m[1m[35mroot@bayouos[0m(B[35m[39m [33m~[39m [32m❯[39m [K[?2004hnnft list ruleset[?2004l
+table inet bayouos_filter {
+	chain input {
+		type filter hook input priority filter; policy drop;
+		ct state invalid drop comment "drop invalid packets"
+		ct state { established, related } accept comment "allow replies"
+		iif "lo" accept comment "allow loopback"
+		meta l4proto ipv6-icmp accept comment "IPv6 needs ICMPv6 (ND, PMTU)"
+		ip protocol icmp icmp type { destination-unreachable, echo-request, time-exceeded } limit rate 10/second burst 5 packets accept
+		tcp dport 22 ct state new limit rate 6/minute burst 5 packets accept comment "rate-limited SSH"
+		counter packets 16 bytes 1508 comment "dropped inbound"
+	}
+
+	chain forward {
+		type filter hook forward priority filter; policy drop;
+	}
+
+	chain output {
+		type filter hook output priority filter; policy accept;
+	}
+}
+[1m[7m#[27m[1m[0m(B                                                                                [0m(B[27m[24m[J[35m[1m[35mroot@bayouos[0m(B[35m[39m [33m~[39m [32m❯[39m [K[?2004hssysctl vm.swappiness net.ipv4.tcp_congestion_control kernel.kpt [Krr_restrict[?2004l
+vm.swappiness = 180
+net.ipv4.tcp_congestion_control = bbr
+kernel.kptr_restrict = 2
+[1m[7m#[27m[1m[0m(B                                                                                [0m(B[27m[24m[J[35m[1m[35mroot@bayouos[0m(B[35m[39m [33m~[39m [32m❯[39m [K[?2004hssystemd-analyze[?2004l
+Startup finished in 2.792s (kernel) + 50.866s (userspace) = 53.658s 
+graphical.target reached after 50.865s in userspace.
+[1m[7m#[27m[1m[0m(B                                                                                [0m(B[27m[24m[J[35m[1m[35mroot@bayouos[0m(B[35m[39m [33m~[39m [32m❯[39m [K[?2004heecho __BAYOU_$((2+2))_DONE__[?2004l
+__BAYOU_4_DONE__
