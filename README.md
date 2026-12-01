@@ -126,7 +126,7 @@ and ends with *"All N checks passed"*.
 ## What was customized, and why
 
 ### 1. Unique name & identity
-- **Name:** BayouOS (named for the Louisiana bayou; the theme uses Mardi Gras purple/gold/green).
+- **Name:** BayouOS
 - `iso_name`, volume label `BAYOUOS_YYYYMM`, publisher and application metadata in the ISO.
 - `/etc/os-release` → `NAME="BayouOS"`, `ID=bayouos`, `ID_LIKE=arch`. Because `/etc/os-release` is owned by
   the `filesystem` package, shipping it directly would cause a pacman file conflict, so a **pacman hook**
