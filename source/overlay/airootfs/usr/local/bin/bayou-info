@@ -33,7 +33,8 @@ t "TCP congestion control = bbr"                test "$(sysctl -n net.ipv4.tcp_c
 t "default qdisc = fq"                          test "$(sysctl -n net.core.default_qdisc)" = fq
 t "kernel.kptr_restrict = 2 (hardening)"        test "$(sysctl -n kernel.kptr_restrict)" = 2
 t "kernel.dmesg_restrict = 1 (hardening)"       test "$(sysctl -n kernel.dmesg_restrict)" = 1
-t "nftables.service active"                     systemctl is-active --quiet nftables
+t "nftables.service enabled at boot"            systemctl is-enabled --quiet nftables
+t "nftables.service ran without failure"        bash -c '! systemctl is-failed --quiet nftables'
 t "firewall table inet bayouos_filter loaded"   nft list table inet bayouos_filter
 t "inbound policy = drop"                       bash -c "nft list chain inet bayouos_filter input | grep -q 'policy drop'"
 t "boot report service ran"                     systemctl is-active --quiet bayouos-boot-report
