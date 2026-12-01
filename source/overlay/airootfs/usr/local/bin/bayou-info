@@ -1,0 +1,48 @@
+#!/usr/bin/env bash
+# bayou-info: one command that demonstrates every BayouOS customization.
+# Run it inside the VM and screenshot the output for the demo.
+P=$'\e[1;35m'; G=$'\e[1;32m'; Y=$'\e[1;33m'; R=$'\e[1;31m'; N=$'\e[0m'
+pass=0; fail=0
+ok()   { echo "  ${G}✔${N} $*"; pass=$((pass+1)); }
+bad()  { echo "  ${R}✘${N} $*"; fail=$((fail+1)); }
+hdr()  { echo; echo "${P}▌ $*${N}"; }
+t()    { local d=$1; shift; if "$@" >/dev/null 2>&1; then ok "$d"; else bad "$d"; fi; }
+
+echo "${P}BayouOS${N} ${Y}system verification${N}  ($(date '+%F %T'))"
+
+hdr "1. Identity & appearance"
+. /etc/os-release
+echo "     OS: ${PRETTY_NAME}   host: $(cat /etc/hostname)   kernel: $(uname -r)"
+t "os-release branded (ID=${ID})"              test "${ID}" = bayouos
+t "hostname is bayouos"                         test "$(cat /etc/hostname)" = bayouos
+t "custom MOTD installed"                       grep -q BayouOS /etc/motd
+t "custom console font (terminus) configured"   grep -q '^FONT=ter-' /etc/vconsole.conf
+t "fastfetch BayouOS logo present"              test -f /usr/local/share/bayouos/logo.txt
+
+hdr "2. Added software packages"
+for p in fastfetch btop htop ncdu git neovim tmux python jq ripgrep fd bat eza tree; do
+  if v=$(pacman -Q "$p" 2>/dev/null); then ok "$v"; else bad "$p missing"; fi
+done
+
+hdr "3. System-level modifications"
+if grep -q zram /proc/swaps; then
+  ok "zram compressed swap: $(awk '/zram/{printf "%s %.0f MiB", $1, $3/1024}' /proc/swaps) ($(cat /sys/block/zram0/comp_algorithm 2>/dev/null | grep -o '\[[a-z0-9]*\]'))"
+else bad "zram swap not active"; fi
+t "vm.swappiness = 180 (zram-tuned)"            test "$(sysctl -n vm.swappiness)" = 180
+t "TCP congestion control = bbr"                test "$(sysctl -n net.ipv4.tcp_congestion_control)" = bbr
+t "default qdisc = fq"                          test "$(sysctl -n net.core.default_qdisc)" = fq
+t "kernel.kptr_restrict = 2 (hardening)"        test "$(sysctl -n kernel.kptr_restrict)" = 2
+t "kernel.dmesg_restrict = 1 (hardening)"       test "$(sysctl -n kernel.dmesg_restrict)" = 1
+t "nftables.service active"                     systemctl is-active --quiet nftables
+t "firewall table inet bayouos_filter loaded"   nft list table inet bayouos_filter
+t "inbound policy = drop"                       bash -c "nft list chain inet bayouos_filter input | grep -q 'policy drop'"
+t "boot report service ran"                     systemctl is-active --quiet bayouos-boot-report
+t "boot report log written"                     test -s /var/log/bayouos/boot-report.log
+
+echo
+if ((fail == 0)); then
+  echo "${G}All ${pass} checks passed — BayouOS is fully operational.${N}"
+else
+  echo "${Y}${pass} passed, ${R}${fail} failed${N}"
+fi
+exit $((fail > 0))

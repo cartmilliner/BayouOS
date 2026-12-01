@@ -1,0 +1,31 @@
+#!/usr/bin/env bash
+# BayouOS boot health report (run by bayouos-boot-report.service).
+# Records proof that every BayouOS system modification is active at boot.
+LOG_DIR=/var/log/bayouos
+LOG="${LOG_DIR}/boot-report.log"
+mkdir -p "${LOG_DIR}"
+
+check() { # name, command...
+  local name=$1; shift
+  if "$@" >/dev/null 2>&1; then echo "[ OK ] ${name}"; else echo "[FAIL] ${name}"; fi
+}
+
+{
+  echo "==================== BayouOS boot report ===================="
+  echo "date:      $(date -Is)"
+  echo "os:        $(. /etc/os-release && echo "${PRETTY_NAME}")"
+  echo "kernel:    $(uname -r)"
+  echo "hostname:  $(cat /etc/hostname)"
+  echo "cmdline:   $(cat /proc/cmdline)"
+  echo "boot time: $(systemd-analyze 2>/dev/null | head -1)"
+  echo "-------------------------------------------------------------"
+  check "zram swap active (zram-generator)"   grep -q zram /proc/swaps
+  check "swappiness tuned to 180"             test "$(sysctl -n vm.swappiness)" = 180
+  check "TCP BBR congestion control"          test "$(sysctl -n net.ipv4.tcp_congestion_control)" = bbr
+  check "kernel pointer hiding (kptr=2)"      test "$(sysctl -n kernel.kptr_restrict)" = 2
+  check "nftables firewall loaded"            nft list table inet bayouos_filter
+  check "os-release branded as BayouOS"       grep -q '^ID=bayouos' /etc/os-release
+  echo "-------------------------------------------------------------"
+  echo "swap devices:"; swapon --show 2>/dev/null || true
+  echo "============================================================="
+} | tee "${LOG}"

@@ -1,0 +1,14 @@
+[Unit]
+Description=BayouOS boot health report
+Documentation=file:///usr/local/bin/bayou-boot-report
+After=systemd-sysctl.service nftables.service swap.target systemd-modules-load.service
+Wants=swap.target
+
+[Service]
+Type=oneshot
+ExecStart=/usr/local/bin/bayou-boot-report
+RemainAfterExit=yes
+StandardOutput=journal+console
+
+[Install]
+WantedBy=multi-user.target

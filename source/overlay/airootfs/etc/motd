@@ -1,0 +1,14 @@
+
+[1;35m  ____                          [1;33m ___  ____  [0m
+[1;35m | __ )  __ _ _   _  ___  _   _ [1;33m/ _ \/ ___| [0m
+[1;35m |  _ \ / _` | | | |/ _ \| | | |[1;33m | | \___ \ [0m
+[1;35m | |_) | (_| | |_| | (_) | |_| |[1;33m |_| |___) |[0m
+[1;35m |____/ \__,_|\__, |\___/ \__,_|[1;33m\___/|____/ [0m
+[1;35m              |___/             [0m
+[1;32m  Live developer & sysadmin toolkit - built on Arch Linux[0m
+
+  [1;33mbayou-info[0m   verify BayouOS features (zram, firewall, tuning, tools)
+  [1;33mbtop[0m         resource monitor      [1;33mnvim[0m   editor
+  [1;33mrg / fd / bat / eza[0m  modern CLI tools [1;33mtmux[0m   multiplexer
+  Boot report: [1;33m/var/log/bayouos/boot-report.log[0m
+

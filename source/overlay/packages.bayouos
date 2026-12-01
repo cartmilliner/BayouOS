@@ -1,0 +1,27 @@
+# BayouOS package additions (merged into releng's packages.x86_64)
+# Every package here is from the official Arch [core]/[extra] repos.
+
+# --- System monitoring & info ---
+fastfetch          # system info banner shown at login (branding)
+btop               # modern resource monitor (CPU/mem/disk/net)
+htop               # classic process viewer
+ncdu               # interactive disk-usage analyzer
+
+# --- Developer tools ---
+git                # version control
+neovim             # editor
+tmux               # terminal multiplexer for long-running sessions
+python             # scripting / automation
+jq                 # JSON processor for APIs and logs
+
+# --- Modern CLI replacements ---
+ripgrep            # fast recursive grep (rg)
+fd                 # fast find
+bat                # cat with syntax highlighting
+eza                # ls with colors/git status
+tree               # directory tree view
+
+# --- System-level modifications (see README) ---
+zram-generator     # compressed RAM swap
+nftables           # stateful firewall
+terminus-font      # crisp console font

@@ -1,0 +1,28 @@
+{
+  "$schema": "https://github.com/fastfetch-cli/fastfetch/raw/dev/doc/json_schema.json",
+  "logo": {
+    "type": "file",
+    "source": "/usr/local/share/bayouos/logo.txt",
+    "color": { "1": "magenta", "2": "yellow", "3": "green" },
+    "padding": { "right": 2 }
+  },
+  "display": {
+    "separator": "  ",
+    "color": { "keys": "magenta", "title": "yellow" }
+  },
+  "modules": [
+    "title",
+    "separator",
+    { "type": "os",       "key": "OS     " },
+    { "type": "kernel",   "key": "Kernel " },
+    { "type": "uptime",   "key": "Uptime " },
+    { "type": "packages", "key": "Pkgs   " },
+    { "type": "shell",    "key": "Shell  " },
+    { "type": "cpu",      "key": "CPU    " },
+    { "type": "memory",   "key": "Memory " },
+    { "type": "swap",     "key": "zram   " },
+    { "type": "localip",  "key": "IP     " },
+    "break",
+    "colors"
+  ]
+}

@@ -1,0 +1,13 @@
+# /etc/os-release is a symlink owned by the "filesystem" package, so it can't
+# be shipped directly in airootfs (pacman would report a file conflict).
+# This hook replaces it with BayouOS identity right after installation.
+[Trigger]
+Operation = Install
+Operation = Upgrade
+Type = Package
+Target = filesystem
+
+[Action]
+Description = Applying BayouOS os-release identity...
+When = PostTransaction
+Exec = /usr/bin/bash /usr/local/share/bayouos/brand-os-release.sh

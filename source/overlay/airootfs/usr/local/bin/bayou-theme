@@ -1,0 +1,28 @@
+#!/usr/bin/env bash
+# BayouOS console theme: sets the Linux VT 16-colour palette to the
+# BayouOS "Mardi Gras" scheme (purple / gold / green on deep night blue).
+# Only affects the real Linux console (TERM=linux); no-op elsewhere.
+[[ ${TERM:-} == linux ]] || exit 0
+
+palette=(
+  0 141420  # black      -> night
+  1 e05561  # red
+  2 4caf50  # green      -> Mardi Gras green
+  3 f2a900  # yellow     -> gold
+  4 5c6bc0  # blue
+  5 9b59b6  # magenta    -> BayouOS purple
+  6 26a69a  # cyan
+  7 d8d8e0  # white
+  8 4a4a5a  # bright black
+  9 ff6e7a  # bright red
+  A 81c784  # bright green
+  B ffd54f  # bright yellow
+  C 7986cb  # bright blue
+  D c39bd3  # bright magenta
+  E 4dd0e1  # bright cyan
+  F ffffff  # bright white
+)
+for ((i = 0; i < ${#palette[@]}; i += 2)); do
+  printf '\e]P%s%s' "${palette[i]}" "${palette[i+1]}"
+done
+printf '\e[0m'

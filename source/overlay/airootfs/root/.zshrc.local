@@ -1,0 +1,29 @@
+# BayouOS shell customization (sourced by grml-zsh-config's /etc/zsh/zshrc)
+
+# Console colour theme (Linux VT only)
+/usr/local/bin/bayou-theme
+
+# Prompt:  [purple]root@bayouos [gold]~/dir [green](git-branch) ❯
+prompt off 2>/dev/null
+setopt prompt_subst
+autoload -Uz vcs_info
+zstyle ':vcs_info:git:*' formats ' %F{green}(%b)%f'
+precmd_functions+=(vcs_info)
+PROMPT='%F{magenta}%B%n@%m%b%f %F{yellow}%~%f${vcs_info_msg_0_} %(?.%F{green}.%F{red})❯%f '
+
+# Modern CLI aliases
+alias ls='eza --group-directories-first --icons=never'
+alias ll='eza -lah --git --group-directories-first'
+alias tree='eza --tree'
+alias cat='bat --paging=never --style=plain'
+alias grep='grep --color=auto'
+alias top='btop'
+alias vim='nvim'
+alias fw='nft list ruleset'
+export EDITOR=nvim
+export BAT_THEME=ansi
+
+# Welcome banner (interactive shells only, once per login)
+if [[ -o interactive && -o login ]]; then
+  fastfetch 2>/dev/null
+fi
